@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34221.43
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Clinica_Agora_Vai", "Clinica_Agora_Vai.csproj", "{52BD88A8-5C73-4A37-B2EE-A6D64B83FBC6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{52BD88A8-5C73-4A37-B2EE-A6D64B83FBC6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52BD88A8-5C73-4A37-B2EE-A6D64B83FBC6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52BD88A8-5C73-4A37-B2EE-A6D64B83FBC6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52BD88A8-5C73-4A37-B2EE-A6D64B83FBC6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D1292B68-932B-4136-AC98-D47954823FEE}
+	EndGlobalSection
+EndGlobal

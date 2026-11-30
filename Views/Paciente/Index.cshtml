@@ -1,0 +1,53 @@
+﻿@model IEnumerable<CORE_Clinica.Models.Paciente>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.paciente_nome)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.paciente_CPF)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.paciente_telefone)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.paciente_nascimento)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.paciente_nome)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.paciente_CPF)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.paciente_telefone)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.paciente_nascimento)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.paciente_ID">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.paciente_ID">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.paciente_ID">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
