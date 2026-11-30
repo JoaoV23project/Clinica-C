@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Clinica_Agora_Vai")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+35dd461c57a74a65c1f93a5ca8d4fe24721c8a63")]
 [assembly: System.Reflection.AssemblyProductAttribute("Clinica_Agora_Vai")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Clinica_Agora_Vai")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
