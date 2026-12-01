@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\Clinica_Agora_Vai.props" />
-</Project>

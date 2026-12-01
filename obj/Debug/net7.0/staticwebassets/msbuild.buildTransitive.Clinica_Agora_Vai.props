@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\buildMultiTargeting\Clinica_Agora_Vai.props" />
-</Project>
